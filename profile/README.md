@@ -35,6 +35,12 @@ Explore projects from our lab and collaborators. [Find papers, code, and data](h
 | Can models solve harder problems and prove theorems? | [MathAdv](https://github.com/margotyjx/MathAdv) · [Easy2Hard-Bench](https://github.com/umd-huang-lab/Easy2Hard-Bench) · [Easy-to-Hard](https://github.com/aks2203/easy-to-hard-data) |
 | Can models interpret time series and transactions? | [TSRBench](https://github.com/tianyi-lab/TSRBench) · [PersonaLedger](https://github.com/CapitalOne-Research/PersonaLedger) |
 
+### Reasoning and scientific judgment
+
+![A question moves among difficulty levels. Triangles rearrange to show two equal areas. Review ratings cluster as AI reviews feed back into training.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/reasoning.svg)
+
+[**Ladders of Thought**](https://arxiv.org/abs/2609.25643) adapts the difficulty of training questions. [**MathAdv**](https://github.com/margotyjx/MathAdv) tests whether a prover can handle equivalent statements of a theorem. [**When AI Reviews Train AI Reviewers**](https://arxiv.org/abs/2609.20942) studies how training on AI reviews can make later judgments more alike.
+
 ### Model behavior
 
 - **[LatentShield](https://github.com/umd-huang-lab/LatentShield)** · ICLR 2027<br>
@@ -47,6 +53,10 @@ Explore projects from our lab and collaborators. [Find papers, code, and data](h
 
 ### Agent reasoning
 
+![Two agents compare rankings and values. Past runs inform a guide for adapting tools. A specialist joins a team between planning and validation.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/agents.svg)
+
+[**Who Should Know What?**](https://arxiv.org/abs/2611.07667) compares what happens when trading agents see ranked preferences or exact values. [**Meta²**](https://meta-square.github.io/) uses past experience to adapt an agent’s tools and instructions. [**RoleFlow**](https://arxiv.org/abs/2610.30429) changes who does what as a team works through a task.
+
 - **[FlowBank](https://github.com/umd-huang-lab/FlowBank)** · NeurIPS 2026<br>
   We build a library of agent workflows in advance and select one for each new query. [Run the examples without an API key](https://github.com/umd-huang-lab/FlowBank#inference-with-existing-examples).
 - **[VeriGate](https://github.com/umd-huang-lab/VeriGate)** and **[β-OPSD](https://github.com/umd-huang-lab/beta-opsd)** · 2026 preprints<br>
@@ -54,6 +64,12 @@ Explore projects from our lab and collaborators. [Find papers, code, and data](h
 
 **Reasoning efficiency** · [Parallel-Probe](https://github.com/zhengkid/Parallel-Probe) ([demo](https://huggingface.co/spaces/EfficientReasoning/efficient_reasoning_online_judgement)) · [Hold Onto That Thought](https://github.com/minghui-liu/kvpress)<br>
 **Scientific review** · [TrustReviewer](https://github.com/hosytuyen/TrustReviewer)
+
+### What can we learn from a closer look?
+
+![A lens highlights model activations. A drone checks whether a bottle landed in a basket. One video of a human grasping a can guides two different robot grasps.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/frontier.svg)
+
+[**ICA Lens**](https://liusida.github.io/ica-lens-paper/) finds interpretable patterns in language model activations. [**Fly-by-Code**](https://fly-by-code.github.io/) sends a drone to inspect the outcome of a task. [**Dex-One2Many**](https://dex-one2many.github.io/) uses one human video to teach robots different ways to grasp an object.
 
 ### World models
 
