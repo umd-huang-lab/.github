@@ -16,6 +16,8 @@ See the [Erasing the Invisible](https://erasinginvisible.github.io/) competition
 
 ### Benchmarks by research question
 
+![WAVES checks an edited image for a watermark. Mementos follows a plant growing across three frames. Easy-to-Hard traces paths through small and large mazes.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/benchmarks.svg)
+
 Explore projects from our lab and collaborators. [Find papers, code, and data](https://github.com/umd-huang-lab/.github/blob/main/profile/benchmarks.md) · [Browse on Hugging Face](https://huggingface.co/collections/furonghuang-lab/benchmarks-and-datasets)
 
 | What can we test? | Projects |
@@ -55,10 +57,14 @@ Explore projects from our lab and collaborators. [Find papers, code, and data](h
 
 ### World models
 
+![MomaGraph links a drawer to its handle and contents. TraceVLA shows a gripper’s recent motion. AuRA uses a robot to lift a flexible object and reconstruct its digital twin.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/robots.svg)
+
+[**MomaGraph**](https://github.com/HybridRobotics/MomaGraph) tracks objects and their relationships as a scene changes. [**TraceVLA**](https://github.com/umd-huang-lab/tracevla) overlays recent motion on a robot’s camera view. [**AuRA**](https://github.com/Yoonkyo/AuRA) uses robot interactions to build digital twins of soft objects.
+
 - **[μ₀](https://github.com/umd-huang-lab/mu0)** · CoRL 2026<br>
   Given a task, μ₀ predicts how points on hands, tools, and objects need to move in 3D. [Watch the robot demonstrations](https://mu0-wm.github.io/) · [RoboCasa policy](https://huggingface.co/furonghuang-lab/mu0-policy)
 - **[TraceGen](https://github.com/umd-huang-lab/TraceGen)** · CVPR 2026<br>
   We represent motion as 3D paths so a robot can learn from videos of people and robots with different bodies. [Explore the benchmark](https://tracegen.github.io/) · [LIBERO frames and traces](https://huggingface.co/datasets/yoonkyojung/TraceGenLibero)
 
-**Motion tracking** · [TraceForge](https://github.com/umd-huang-lab/TraceForge) · [TraceExtract](https://github.com/umd-huang-lab/TraceExtract) · [TraceVLA](https://github.com/umd-huang-lab/tracevla)<br>
-**Robot learning** · [HumanEgo](https://github.com/TX-Leo/HumanEgo) · [Guava](https://github.com/hdacnw/guava-release) · [DynaFLIP](https://github.com/JU-SUK/DynaFLIP) · [SkillFormer data](https://huggingface.co/datasets/amirsh1376/SkillUMI_OXT) · [AuRA](https://github.com/Yoonkyo/AuRA)
+**Motion tracking** · [TraceForge](https://github.com/umd-huang-lab/TraceForge) · [TraceExtract](https://github.com/umd-huang-lab/TraceExtract)<br>
+**Robot learning** · [HumanEgo](https://github.com/TX-Leo/HumanEgo) · [Guava](https://github.com/hdacnw/guava-release) · [DynaFLIP](https://github.com/JU-SUK/DynaFLIP) · [SkillFormer data](https://huggingface.co/datasets/amirsh1376/SkillUMI_OXT)

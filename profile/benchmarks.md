@@ -29,6 +29,8 @@ Choose a task to find the corresponding paper and resources from our lab and col
 
 ## Multimodal reasoning
 
+![A three-disk puzzle illustrates planning in MORSE-500. AutoHallusion removes a cup beside a teapot. The Low-Frequency Trap marks each bounce on a timeline.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/vision.svg)
+
 | Project and resources | What you can test |
 | --- | --- |
 | **[MORSE-500](https://github.com/morse-benchmark/morse-500)**<br>[Paper](https://arxiv.org/abs/2506.05523) · [Data](https://huggingface.co/datasets/video-reasoning/morse-500) · [Video viewer](https://huggingface.co/datasets/video-reasoning/morse-500-view) | Test reasoning across 500 scripted videos with controlled variations. |
