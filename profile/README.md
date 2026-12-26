@@ -2,11 +2,11 @@
 
 We’re [Furong Huang’s lab](https://www.cs.umd.edu/people/furongh) at the University of Maryland, College Park. We study how agents make decisions, how robots learn from video, and where AI systems fail.
 
-[Research](https://furong-huang.com/research/) · [People](https://furong-huang.com/people/) · [Publications](https://furong-huang.com/publications/) · [Benchmark guide](https://github.com/umd-huang-lab/.github/blob/main/profile/benchmarks.md) · [Hugging Face](https://huggingface.co/furonghuang-lab) · [Join the lab](https://furong-huang.com/join/)
+[Research](https://furong-huang.com/research/) · [People](https://furong-huang.com/people/) · [Publications](https://furong-huang.com/publications/) · [Benchmarks](https://github.com/umd-huang-lab/.github/blob/main/profile/benchmarks.md) · [Hugging Face](https://huggingface.co/furonghuang-lab) · [Join the lab](https://furong-huang.com/join/)
 
 ![A lens reveals patterns in model activations, a query selects an agent workflow, and three points trace the predicted motion of an object.](https://raw.githubusercontent.com/umd-huang-lab/.github/main/profile/assets/research.svg)
 
-[Model behavior and safety](#model-behavior-and-safety) · [Agent teams](#agent-teams) · [World models and robotics](#world-models-and-robotics) · [Vision and language](#vision-and-language) · [Reasoning and review](#reasoning-and-scientific-review)
+[Safety](#model-behavior-and-safety) · [Agents](#agent-teams) · [Robotics](#world-models-and-robotics) · [Vision](#vision-and-language) · [Reasoning](#reasoning-and-scientific-review)
 
 ## Model behavior and safety
 
